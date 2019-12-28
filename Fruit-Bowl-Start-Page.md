@@ -23,7 +23,7 @@ return None
 
 
 
-### completed code block
+### completed code block(you should not put in a completed code block, just snippets if they contribute)
 
 ```python
 amy_fruit_bowl = [
