@@ -8,12 +8,16 @@ Welcome to the fruitbowl wiki!
 
 pseudo code
 
-`
+```
 create list fruit_bowl= [ ["apples, 2], ["oranges , 3 ],... ]
-define function add_fruit(L) 
 
-
-`
+define function add_fruit(L) takes m x [string,integer] list
+print out list with item numbers
+input: item to edit?
+input: how many apples would you like to add
+add apples to the value
+return None
+```
 
 <a href="https://github.com/paul-khouri/fruitbowl/projects/2"> Adding fruit component </a>
 
