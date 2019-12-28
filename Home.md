@@ -1,4 +1,4 @@
 Welcome to the fruitbowl wiki!
 
 <h1> Heading </h1>
-<img class="imgSizer" src="https://raw.githubusercontent.com/paul-khouri/fruitbowl/master/images/GeneralPlanning-Structure-plan.png">
+<img class="imgSizer" src="https://raw.githubusercontent.com/paul-khouri/fruitbowl/master/images/GeneralPlanning-Fruit Structure.png">
