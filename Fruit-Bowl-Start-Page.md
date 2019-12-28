@@ -58,5 +58,10 @@ def add_fruit(L):
 add_fruit(amy_fruit_bowl)
 
 ```
+
+### Testing Reflection
+
+### Testing Evidence
+
 <img class="imgSizer" src="https://raw.githubusercontent.com/paul-khouri/fruitbowl/master/images/adding_screen_shot.jpg">
 
