@@ -5,6 +5,8 @@
 
 <img src="https://raw.githubusercontent.com/paul-khouri/fruitbowl/master/images/Sprint_1_plan.jpg">
 
+## Basic test (see review in planning board)
+
 ```
 /usr/local/bin/python3.7 /Users/Paul/Documents/Python_projects/FruitBowlGitHub/fruit_sprint_1.py
 R : Review Contents
